@@ -1,0 +1,1 @@
+As big plays (jogadas de 20 ou mais jardas) sempre me atraíram pela sua capacidade de influenciar o jogo. Então eu decidi estudá-las neste repositório.
