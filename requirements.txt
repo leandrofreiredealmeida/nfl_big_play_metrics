@@ -1,0 +1,13 @@
+# nfl-data-py 0.3.3 declara pandas<2.0 e numpy<2.0, mas funciona com versões
+# mais recentes no Python 3.13 (onde pandas 1.x não tem wheels pré-compiladas).
+nfl-data-py==0.3.3
+pandas>=1.0
+numpy>=1.0
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.18
+notebook>=7.0
+ipykernel
+appdirs
+requests
+pyarrow

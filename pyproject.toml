@@ -1,0 +1,15 @@
+[project]
+name = "nfl_big_play_metrics"
+version = "0.1.0"
+description = "Métricas de jogadas explosivas na NFL"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.format]
+quote-style = "double"
